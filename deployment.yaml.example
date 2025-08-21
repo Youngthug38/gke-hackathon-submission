@@ -1,0 +1,7 @@
+# deployment.yaml.example
+... (all the other config is the same) ...
+        env:
+        - name: COVALENT_API_KEY
+          value: "<PASTE YOUR COVALENT KEY HERE>"
+        - name: GEMINI_API_KEY
+          value: "<PASTE YOUR GEMINI KEY HERE>"

@@ -1,0 +1,8 @@
+# Ignore the local environment file
+.env
+
+# Ignore the main deployment file with secrets
+deployment.yaml
+
+# Ignore Python cache files
+__pycache__/
